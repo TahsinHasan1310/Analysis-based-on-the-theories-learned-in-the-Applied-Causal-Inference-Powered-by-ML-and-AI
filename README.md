@@ -1,2 +1,2 @@
-# Analysis-based-on-the-theories-learned-in-the-Applied-Causal-Inference-Powered-by-ML-and-AI
-This repository showcases the data analysis and causal inference analyses that I have done. Mostly, I followed the Applied Causal Inference Powered by ML and AI book for the theories. Besides, I used my prior knowledge on causal inference methods such as Diff-in-Diff, IV etc. My aim to show the potential employer my expertise on this topic. 
+# Member Behavior, Care Access, and Healthcare Cost: A Causal Machine Learning Portfolio
+
